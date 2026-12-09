@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+humblemedical/node_modules
+humblemedical/dist

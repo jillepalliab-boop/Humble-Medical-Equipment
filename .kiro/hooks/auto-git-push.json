@@ -1,0 +1,11 @@
+{
+  "hooks": [
+    {
+      "name": "Auto Git Commit & Push",
+      "description": "Automatically commits and pushes all changes to GitHub on every file save",
+      "event": "file_save",
+      "enabled": true,
+      "run": "cd \"d:\\Humble Medical Equipment\\humblemedical\" && git add -A && git diff --cached --quiet || git commit -m \"Auto-save: $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')\" && git push"
+    }
+  ]
+}
