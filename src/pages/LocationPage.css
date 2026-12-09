@@ -1,0 +1,55 @@
+.location-hero {
+  min-height: 420px;
+  display: flex;
+  align-items: flex-end;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.location-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(23,43,77,0.9) 0%, rgba(23,43,77,0.5) 60%, transparent 100%);
+}
+.location-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 48px 20px;
+}
+.location-hero-badges { display: flex; gap: 8px; }
+
+.location-content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+.keywords-card, .contact-card {
+  background: var(--light-bg);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+.keywords-title { font-size: 0.9rem; font-weight: 700; margin-bottom: 10px; }
+.keywords-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.keywords-list li { font-size: 0.85rem; color: var(--primary); font-weight: 500; }
+.contact-card h3 { font-size: 0.9rem; font-weight: 700; margin-bottom: 10px; }
+.contact-card p { display: flex; align-items: center; gap: 8px; font-size: 0.88rem; color: var(--navy); margin-bottom: 8px; }
+.contact-card svg { color: var(--teal); }
+.contact-card a { color: var(--primary); font-weight: 600; }
+
+.other-locs { display: flex; gap: 20px; justify-content: center; margin-top: 24px; flex-wrap: wrap; }
+.other-loc-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px 32px;
+  color: inherit;
+}
+.other-loc-card h3 { font-size: 1.1rem; font-weight: 700; }
+.other-loc-card p { font-size: 0.82rem; color: var(--grey-600); }
+
+@media (max-width: 768px) {
+  .location-content-grid { grid-template-columns: 1fr; }
+}

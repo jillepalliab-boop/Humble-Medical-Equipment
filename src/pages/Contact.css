@@ -1,0 +1,68 @@
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 48px;
+  align-items: start;
+}
+.contact-info-title { font-size: 1.3rem; font-weight: 700; margin-bottom: 20px; }
+.contact-info-cards { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
+.contact-info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  background: var(--light-bg);
+  border-radius: var(--radius-md);
+  color: var(--navy);
+  transition: box-shadow var(--transition);
+}
+.contact-info-card:hover { box-shadow: var(--shadow-sm); }
+.ci-icon {
+  color: var(--primary);
+  background: var(--white);
+  width: 40px; height: 40px;
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.ci-icon.teal { color: var(--teal); }
+.ci-label { font-size: 0.75rem; font-weight: 600; color: var(--grey-400); margin-bottom: 2px; }
+.ci-value { font-size: 0.95rem; font-weight: 700; }
+.ci-note { font-size: 0.75rem; color: var(--teal); margin-top: 2px; }
+
+.contact-locations-title { font-size: 0.9rem; font-weight: 700; margin-bottom: 14px; }
+.contact-loc {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+.contact-loc strong { font-size: 0.9rem; color: var(--navy); display: block; }
+.contact-loc p { font-size: 0.82rem; color: var(--grey-600); margin-top: 2px; }
+
+.contact-form-col {}
+.contact-form {
+  background: var(--white);
+  border: 1px solid var(--grey-200);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+}
+.form-title { font-size: 1.3rem; font-weight: 700; margin-bottom: 20px; }
+
+.form-success {
+  background: var(--white);
+  border: 1px solid var(--grey-200);
+  border-radius: var(--radius-lg);
+  padding: 48px 32px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.form-success h2 { font-size: 1.5rem; }
+.form-success p { color: var(--grey-600); line-height: 1.65; }
+
+@media (max-width: 768px) {
+  .contact-layout { grid-template-columns: 1fr; }
+}

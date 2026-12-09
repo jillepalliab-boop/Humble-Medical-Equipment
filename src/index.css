@@ -1,0 +1,224 @@
+/* =============================================
+   HUMBLE MEDICAL EQUIPMENT – Global Styles
+   Brand colors extracted from logo.jpeg:
+   Primary Blue  : #1A56C4
+   Teal/Green    : #1AAB8A
+   White         : #FFFFFF
+   Dark Navy     : #172B4D
+   Light Blue bg : #EAF4FC
+============================================= */
+
+:root {
+  --primary:   #1A56C4;
+  --teal:      #1AAB8A;
+  --white:     #FFFFFF;
+  --navy:      #172B4D;
+  --light-bg:  #EAF4FC;
+  --grey-100:  #F5F7FA;
+  --grey-200:  #E8ECF0;
+  --grey-400:  #9AA3B0;
+  --grey-600:  #5A6478;
+  --danger:    #DC2626;
+  --warning:   #F59E0B;
+  --success:   #16A34A;
+
+  --font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 4px rgba(26,86,196,.08);
+  --shadow-md: 0 4px 16px rgba(26,86,196,.12);
+  --shadow-lg: 0 8px 32px rgba(26,86,196,.16);
+  --transition: 0.22s ease;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: var(--font-sans);
+  color: var(--navy);
+  background: var(--white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+button { cursor: pointer; font-family: inherit; }
+input, select, textarea { font-family: inherit; }
+
+/* Utility */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.section { padding: 64px 0; }
+.section-sm { padding: 40px 0; }
+
+.text-primary  { color: var(--primary); }
+.text-teal     { color: var(--teal); }
+.text-navy     { color: var(--navy); }
+.text-grey     { color: var(--grey-600); }
+.text-center   { text-align: center; }
+
+.bg-primary  { background: var(--primary); }
+.bg-teal     { background: var(--teal); }
+.bg-light    { background: var(--light-bg); }
+.bg-grey     { background: var(--grey-100); }
+.bg-navy     { background: var(--navy); }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 24px;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: 2px solid transparent;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--primary);
+  color: var(--white);
+  border-color: var(--primary);
+}
+.btn-primary:hover {
+  background: #1548a8;
+  border-color: #1548a8;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+.btn-teal {
+  background: var(--teal);
+  color: var(--white);
+  border-color: var(--teal);
+}
+.btn-teal:hover {
+  background: #158e74;
+  border-color: #158e74;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+  border-color: var(--primary);
+}
+.btn-outline:hover {
+  background: var(--primary);
+  color: var(--white);
+  transform: translateY(-1px);
+}
+.btn-outline-white {
+  background: transparent;
+  color: var(--white);
+  border-color: var(--white);
+}
+.btn-outline-white:hover {
+  background: var(--white);
+  color: var(--primary);
+}
+.btn-sm { padding: 7px 16px; font-size: 0.85rem; }
+.btn-lg { padding: 14px 32px; font-size: 1.05rem; }
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+.badge-blue  { background: var(--light-bg); color: var(--primary); }
+.badge-teal  { background: #D1FAF0; color: #0D7A60; }
+.badge-sale  { background: #FEF3C7; color: #92400E; }
+.badge-rent  { background: #EDE9FE; color: #5B21B6; }
+
+/* Cards */
+.card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--grey-200);
+  overflow: hidden;
+  transition: box-shadow var(--transition), transform var(--transition);
+}
+.card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+/* Section headings */
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+.section-subtitle {
+  font-size: 1.05rem;
+  color: var(--grey-600);
+  margin-bottom: 40px;
+}
+.section-label {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 8px;
+}
+
+/* Grid */
+.grid { display: grid; gap: 24px; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+/* Form */
+.form-group { margin-bottom: 20px; }
+.form-label { display: block; font-size: 0.9rem; font-weight: 600; color: var(--navy); margin-bottom: 6px; }
+.form-input, .form-select, .form-textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid var(--grey-200);
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  color: var(--navy);
+  background: var(--white);
+  transition: border-color var(--transition);
+  outline: none;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(26,86,196,0.1);
+}
+.form-textarea { resize: vertical; min-height: 120px; }
+
+/* Divider */
+.divider { height: 1px; background: var(--grey-200); margin: 24px 0; }
+
+/* Responsive helpers */
+@media (max-width: 1024px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .section { padding: 48px 0; }
+  .section-title { font-size: 1.6rem; }
+  .container { padding: 0 16px; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--grey-100); }
+::-webkit-scrollbar-thumb { background: var(--grey-400); border-radius: 3px; }
+
+/* Page transition */
+.page-enter { animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
