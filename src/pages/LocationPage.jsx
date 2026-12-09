@@ -85,10 +85,10 @@ export default function LocationPage() {
               </ul>
 
               <div style={{ marginTop: '24px', display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
-                <a href="https://wa.me/919999999999" className="btn btn-teal" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/919666566881" className="btn btn-teal" target="_blank" rel="noopener noreferrer">
                   <MessageCircle size={16} /> WhatsApp Enquiry
                 </a>
-                <a href="tel:+919999999999" className="btn btn-outline">
+                <a href="tel:+919666566881" className="btn btn-outline">
                   <Phone size={16} /> Call Us
                 </a>
               </div>
@@ -105,8 +105,8 @@ export default function LocationPage() {
               </div>
               <div className="contact-card">
                 <h3>Contact for {data.name}</h3>
-                <p><Phone size={14} /> <a href="tel:+919999999999">+91 99999 99999</a></p>
-                <p><MessageCircle size={14} /> <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
+                <p><Phone size={14} /> <a href="tel:+919666566881">+91 96665 66881</a></p>
+                <p><MessageCircle size={14} /> <a href="https://wa.me/919666566881" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
                 <p><MapPin size={14} /> {data.address}</p>
               </div>
             </div>

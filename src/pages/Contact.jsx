@@ -30,18 +30,18 @@ export default function Contact() {
             <h2 className="contact-info-title">How to Reach Us</h2>
 
             <div className="contact-info-cards">
-              <a href="tel:+919999999999" className="contact-info-card">
+              <a href="tel:+919666566881" className="contact-info-card">
                 <div className="ci-icon"><Phone size={20} /></div>
                 <div>
                   <div className="ci-label">Phone</div>
-                  <div className="ci-value">+91 99999 99999</div>
+                  <div className="ci-value">+91 96665 66881</div>
                 </div>
               </a>
-              <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" className="contact-info-card">
+              <a href="https://wa.me/919666566881" target="_blank" rel="noopener noreferrer" className="contact-info-card">
                 <div className="ci-icon teal"><MessageCircle size={20} /></div>
                 <div>
                   <div className="ci-label">WhatsApp</div>
-                  <div className="ci-value">+91 99999 99999</div>
+                  <div className="ci-value">+91 96665 66881</div>
                   <div className="ci-note">Quickest response</div>
                 </div>
               </a>
@@ -87,7 +87,7 @@ export default function Contact() {
                 <CheckCircle2 size={48} style={{ color: 'var(--teal)' }} />
                 <h2>Message Sent!</h2>
                 <p>Thank you for reaching out. Our team will contact you within one business day.</p>
-                <a href="https://wa.me/919999999999" className="btn btn-teal" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/919666566881" className="btn btn-teal" target="_blank" rel="noopener noreferrer">
                   <MessageCircle size={16} /> Also WhatsApp Us for Faster Response
                 </a>
               </div>

@@ -19,7 +19,7 @@ export default function Footer() {
               for purchase and rent.
             </p>
             <a
-              href="https://wa.me/919999999999"
+              href="https://wa.me/919666566881"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-teal btn-sm"
@@ -90,11 +90,11 @@ export default function Footer() {
             <ul className="footer-contact-list">
               <li>
                 <Phone size={14} />
-                <a href="tel:+919999999999">+91 99999 99999</a>
+                <a href="tel:+919666566881">+91 96665 66881</a>
               </li>
               <li>
                 <MessageCircle size={14} />
-                <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/919666566881" target="_blank" rel="noopener noreferrer">
                   WhatsApp
                 </a>
               </li>

@@ -59,9 +59,9 @@ export default function Navbar() {
           <span className="topbar-text">
             📍 Serving Vijayawada · Rajahmundry · Guntur
           </span>
-          <a href="tel:+919999999999" className="topbar-phone">
+          <a href="tel:+919666566881" className="topbar-phone">
             <Phone size={14} />
-            +91 99999 99999
+            +91 96665 66881
           </a>
         </div>
       </div>
