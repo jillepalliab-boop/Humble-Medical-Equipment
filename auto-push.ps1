@@ -3,7 +3,7 @@
 # Uses a signal file to bridge the event handler runspace gap
 # ============================================================
 
-$repo      = "d:\Humble Medical Equipment\humblemedical"
+$repo      = "d:\Humble Medical Equipment"
 $watchPath = "$repo\src"
 $signal    = "$repo\.autopush_signal"
 
@@ -24,7 +24,7 @@ $watcher.NotifyFilter = [IO.NotifyFilters]'LastWrite,FileName,DirectoryName'
 # Event handler writes a signal file (works across runspaces)
 $onChange = {
   $f   = $Event.SourceEventArgs.FullPath
-  $sig = "d:\Humble Medical Equipment\humblemedical\.autopush_signal"
+  $sig = "d:\Humble Medical Equipment\.autopush_signal"
   # Write timestamp to signal file
   [System.IO.File]::WriteAllText($sig, [datetime]::Now.ToString("o"))
   $short = $f.Replace("d:\Humble Medical Equipment\humblemedical\src\","")

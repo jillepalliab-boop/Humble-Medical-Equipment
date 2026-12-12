@@ -88,9 +88,9 @@ export default function Home() {
               <Link to="/medical-equipment-on-rent" className="btn btn-teal btn-lg">
                 <CalendarDays size={18} /> Rent Equipment
               </Link>
-              <a href="https://wa.me/919666566881" target="_blank" rel="noopener noreferrer" className="btn btn-outline-white btn-lg">
-                <MessageCircle size={18} /> WhatsApp Us
-              </a>
+              <Link to="/contact-us" className="btn btn-outline-white btn-lg">
+                Contact Our Team
+              </Link>
             </div>
             <div className="hero-stats">
               <div className="hero-stat">
