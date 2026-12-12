@@ -214,28 +214,31 @@
 .cat-card { display: block; color: inherit; border-radius: var(--radius-md); overflow: hidden; }
 .cat-img-wrap {
   position: relative;
-  aspect-ratio: 16/9;
+  aspect-ratio: 4/3;
   overflow: hidden;
-  background: var(--grey-100);
+  background: var(--grey-200);
 }
 .cat-img-wrap img {
   width: 100%; height: 100%;
   object-fit: cover;
+  object-position: center;
   transition: transform 0.4s ease;
+  display: block;
 }
 .cat-card:hover .cat-img-wrap img { transform: scale(1.06); }
 .cat-gradient {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, transparent 40%, rgba(23,43,77,0.6));
+  background: linear-gradient(to bottom, rgba(0,0,0,0.05) 0%, rgba(23,43,77,0.55) 100%);
 }
 .cat-emoji {
   position: absolute;
   bottom: 10px; left: 12px;
-  font-size: 1.6rem;
-  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+  font-size: 1.5rem;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+  line-height: 1;
 }
-.cat-body { padding: 16px; }
+.cat-body { padding: 16px; background: var(--white); }
 .cat-name { font-size: 0.97rem; font-weight: 800; color: var(--navy); margin-bottom: 5px; }
 .cat-desc { font-size: 0.82rem; color: var(--grey-600); line-height: 1.5; margin-bottom: 10px; }
 .cat-link {
