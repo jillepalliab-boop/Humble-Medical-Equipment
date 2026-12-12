@@ -58,20 +58,6 @@ export const categories = [
     image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80',
   },
 ];
-    icon: '🪑',
-    description: 'Bedside lockers, overbed tables, IV stands and examination tables.',
-    slug: 'hospital-furniture',
-    image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&q=80',
-  },
-  {
-    id: 'home-healthcare',
-    name: 'Home Healthcare',
-    icon: '🏠',
-    description: 'Thermometers, glucometers, nebulizers and personal care products.',
-    slug: 'home-healthcare',
-    image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80',
-  },
-];
 
 export const products = [
   // --- Hospital Beds ---
