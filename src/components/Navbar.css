@@ -331,11 +331,11 @@
   .mobile-menu-btn { display: flex; }
   .mobile-overlay { display: block; }
   .mobile-menu { display: flex; }
+  /* Hide topbar on tablet/mobile — phone number is in mobile menu */
+  .topbar { display: none; }
 }
 
 @media (max-width: 480px) {
-  .topbar-locations { font-size: 0.72rem; }
-  .topbar-wa { display: none; }
   .navbar-inner { height: 56px; }
   .navbar-logo img { height: 36px; }
 }
