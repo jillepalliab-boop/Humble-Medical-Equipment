@@ -2,10 +2,21 @@
 // Humble Medical Equipment – Product catalogue
 // ============================================================
 
-// Local asset images
-import imgOxygenCylinder from '../assets/oxygen cylinder.webp';
-import imgWheelchair from '../assets/Wheelchairs & Mobility.webp';
-import imgHomeHealthcare from '../assets/home healthcare.jpg';
+// ── Category images (local assets) ──
+import imgOxygenCylinder   from '../assets/oxygen cylinder.webp';
+import imgWheelchair       from '../assets/Wheelchairs & Mobility.webp';
+import imgHomeHealthcare   from '../assets/home healthcare.jpg';
+
+// ── Product images (local assets) ──
+import imgBedElectric3F    from '../assets/bed-electric-3function.jpg';
+import imgBedManual2F      from '../assets/bed-manual-2function.jpg';
+import imgBedSemiFowler    from '../assets/bed-semi-fowler.jpg';
+import imgBedICU5F         from '../assets/bed-icu-5function.jpg';
+import imgAirMattress      from '../assets/air-mattress.jpg';
+import imgOxyCon5LPM       from '../assets/oxygen-concentrator-5lpm.jpg';
+import imgOxyCon10LPM      from '../assets/oxygen-concentrator-10lpm.jpg';
+import imgPatientMonitor   from '../assets/patient-monitor.jpg';
+import imgSuctionMachine   from '../assets/suction-machine.jpg';
 
 export const categories = [
   {
@@ -74,7 +85,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
+    image: imgBedElectric3F,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -91,7 +102,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
+    image: imgBedManual2F,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -108,7 +119,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
+    image: imgBedSemiFowler,
     locations: ['Vijayawada', 'Guntur', 'Khammam'],
   },
   {
@@ -125,7 +136,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
+    image: imgBedICU5F,
     locations: ['Vijayawada', 'Khammam'],
   },
   {
@@ -142,7 +153,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
+    image: imgAirMattress,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
 
@@ -301,7 +312,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=500&q=80',
+    image: imgOxyCon5LPM,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -318,7 +329,7 @@ export const products = [
     forSale: true,
     forRent: false,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=500&q=80',
+    image: imgOxyCon10LPM,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -335,7 +346,7 @@ export const products = [
     forSale: true,
     forRent: false,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=500&q=80',
+    image: imgSuctionMachine,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -352,7 +363,7 @@ export const products = [
     forSale: true,
     forRent: false,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=500&q=80',
+    image: imgPatientMonitor,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -369,7 +380,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=500&q=80',
+    image: imgPatientMonitor,
     locations: ['Vijayawada', 'Khammam'],
   },
 
