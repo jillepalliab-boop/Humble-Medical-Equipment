@@ -9,7 +9,8 @@ export const categories = [
     icon: '🛏️',
     description: 'Electric, manual, ICU and semi-Fowler beds for home and hospital.',
     slug: 'hospital-beds',
-    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80',
+    // Hospital bed with patient — clearly a medical bed
+    image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&q=80',
   },
   {
     id: 'oxygen-equipment',
@@ -17,6 +18,7 @@ export const categories = [
     icon: '🫁',
     description: 'Oxygen concentrators, cylinders, flow meters and regulators.',
     slug: 'oxygen-equipment',
+    // Medical oxygen mask / respiratory equipment
     image: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&q=80',
   },
   {
@@ -25,7 +27,8 @@ export const categories = [
     icon: '♿',
     description: 'Manual, electric and commode wheelchairs plus walkers and sticks.',
     slug: 'wheelchairs',
-    image: 'https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&q=80',
+    // Wheelchair clearly visible
+    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80',
   },
   {
     id: 'patient-care',
@@ -33,11 +36,28 @@ export const categories = [
     icon: '🩺',
     description: 'Suction machines, air mattresses, monitors, nebulizers and more.',
     slug: 'patient-care',
-    image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80',
+    // Patient monitoring equipment / hospital monitors
+    image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600&q=80',
   },
   {
     id: 'hospital-furniture',
     name: 'Hospital Furniture',
+    icon: '🪑',
+    description: 'Bedside lockers, overbed tables, IV stands and examination tables.',
+    slug: 'hospital-furniture',
+    // Hospital ward with beds, furniture clearly visible
+    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=600&q=80',
+  },
+  {
+    id: 'home-healthcare',
+    name: 'Home Healthcare',
+    icon: '🏠',
+    description: 'Thermometers, glucometers, nebulizers and personal care products.',
+    slug: 'home-healthcare',
+    // Home care / nurse visiting elderly at home
+    image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80',
+  },
+];
     icon: '🪑',
     description: 'Bedside lockers, overbed tables, IV stands and examination tables.',
     slug: 'hospital-furniture',
