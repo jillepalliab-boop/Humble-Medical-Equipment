@@ -68,6 +68,7 @@ export default function Contact() {
                 { city: 'Vijayawada', desc: 'Primary Service Location, Andhra Pradesh' },
                 { city: 'Rajahmundry', desc: 'Regional Service Location, Andhra Pradesh' },
                 { city: 'Guntur', desc: 'Regional Service Location, Andhra Pradesh' },
+                { city: 'Khammam', desc: 'Service Location, Telangana' },
               ].map(loc => (
                 <div key={loc.city} className="contact-loc">
                   <MapPin size={16} style={{ color: 'var(--teal)', flexShrink: 0 }} />

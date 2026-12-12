@@ -29,6 +29,14 @@ const locationData = {
     address: 'Guntur, Andhra Pradesh',
     type: 'Regional Service Location',
   },
+  khammam: {
+    name: 'Khammam',
+    desc: 'Humble Medical Equipment now serves patients and healthcare providers in Khammam with quality medical equipment for sale and rent. From hospital beds and oxygen concentrators to wheelchairs and home healthcare products — we help you access the right equipment with flexible options.',
+    keywords: ['Medical equipment in Khammam', 'Medical equipment rental Khammam', 'Hospital bed rental Khammam', 'Oxygen concentrator rental Khammam', 'Wheelchair rental Khammam'],
+    image: 'https://images.unsplash.com/photo-1619468129361-605ebea04b44?w=1200&q=80',
+    address: 'Khammam, Telangana',
+    type: 'Service Location',
+  },
 };
 
 export default function LocationPage() {

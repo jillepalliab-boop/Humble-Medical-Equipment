@@ -1,15 +1,11 @@
-.page-header {
-  padding: 48px 0 36px;
-  border-bottom: 1px solid var(--grey-200);
-}
-.page-title { font-size: 2rem; font-weight: 800; margin-bottom: 6px; }
-.page-subtitle { color: var(--grey-600); font-size: 1rem; }
+.product-list-page { min-height: 70vh; }
 
 .filter-bar {
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
+  align-items: center;
 }
 .search-box {
   position: relative;
@@ -18,12 +14,13 @@
 }
 .search-icon {
   position: absolute;
-  left: 10px;
+  left: 11px;
   top: 50%;
   transform: translateY(-50%);
   color: var(--grey-400);
   pointer-events: none;
 }
+.search-box .form-input { padding-left: 36px; }
 .search-clear {
   position: absolute;
   right: 10px;
@@ -33,14 +30,12 @@
   border: none;
   color: var(--grey-400);
   padding: 2px;
+  cursor: pointer;
 }
-.filter-select {
-  min-width: 160px;
-  flex-shrink: 0;
-}
+.filter-select { min-width: 150px; flex-shrink: 0; }
 
 .result-count {
-  font-size: 0.88rem;
+  font-size: 0.85rem;
   color: var(--grey-600);
   margin-bottom: 14px;
 }
@@ -49,13 +44,14 @@
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
+  margin-bottom: 4px;
 }
 .cat-chip {
   background: var(--white);
   border: 1.5px solid var(--grey-200);
   border-radius: 20px;
   padding: 6px 14px;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--navy);
   cursor: pointer;
@@ -63,11 +59,7 @@
   white-space: nowrap;
 }
 .cat-chip:hover { border-color: var(--primary); color: var(--primary); }
-.cat-chip.active {
-  background: var(--primary);
-  border-color: var(--primary);
-  color: var(--white);
-}
+.cat-chip.active { background: var(--primary); border-color: var(--primary); color: var(--white); }
 
 .no-results {
   text-align: center;
@@ -77,5 +69,11 @@
   align-items: center;
   gap: 12px;
 }
-.no-results h3 { font-size: 1.3rem; color: var(--navy); }
+.no-results h3 { font-size: 1.3rem; }
 .no-results p { color: var(--grey-600); }
+
+@media (max-width: 600px) {
+  .filter-bar { gap: 8px; }
+  .filter-select { min-width: 100%; }
+  .search-box { min-width: 100%; }
+}

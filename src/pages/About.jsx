@@ -30,7 +30,7 @@ export default function About() {
               equipment for different healthcare requirements.
             </p>
             <p>
-              With service coverage focused on Vijayawada, Rajahmundry and Guntur,
+              With service coverage focused on Vijayawada, Rajahmundry, Guntur and Khammam,
               we aim to support customers with convenient equipment enquiries,
               flexible rental arrangements and customer assistance.
             </p>

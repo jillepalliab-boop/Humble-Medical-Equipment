@@ -70,7 +70,7 @@ export const products = [
     forRent: true,
     featured: true,
     image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'hb-002',
@@ -87,7 +87,7 @@ export const products = [
     forRent: true,
     featured: true,
     image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'hb-003',
@@ -104,7 +104,7 @@ export const products = [
     forRent: true,
     featured: false,
     image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur'],
+    locations: ['Vijayawada', 'Guntur', 'Khammam'],
   },
   {
     id: 'hb-004',
@@ -121,7 +121,7 @@ export const products = [
     forRent: true,
     featured: true,
     image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&q=80',
-    locations: ['Vijayawada'],
+    locations: ['Vijayawada', 'Khammam'],
   },
   {
     id: 'hb-005',
@@ -138,7 +138,7 @@ export const products = [
     forRent: true,
     featured: false,
     image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
 
   // --- Oxygen Equipment ---
@@ -157,7 +157,7 @@ export const products = [
     forRent: true,
     featured: true,
     image: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'ox-002',
@@ -174,7 +174,7 @@ export const products = [
     forRent: true,
     featured: true,
     image: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur'],
+    locations: ['Vijayawada', 'Guntur', 'Khammam'],
   },
   {
     id: 'ox-003',
@@ -191,7 +191,7 @@ export const products = [
     forRent: true,
     featured: false,
     image: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'ox-004',
@@ -208,7 +208,7 @@ export const products = [
     forRent: false,
     featured: false,
     image: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
 
   // --- Wheelchairs & Mobility ---
@@ -227,7 +227,7 @@ export const products = [
     forRent: true,
     featured: true,
     image: 'https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'wc-002',
@@ -244,7 +244,7 @@ export const products = [
     forRent: true,
     featured: false,
     image: 'https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'wc-003',
@@ -261,7 +261,7 @@ export const products = [
     forRent: true,
     featured: true,
     image: 'https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=500&q=80',
-    locations: ['Vijayawada'],
+    locations: ['Vijayawada', 'Khammam'],
   },
   {
     id: 'wc-004',
@@ -278,7 +278,7 @@ export const products = [
     forRent: true,
     featured: false,
     image: 'https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
 
   // --- Patient Care Equipment ---
@@ -297,7 +297,7 @@ export const products = [
     forRent: true,
     featured: false,
     image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'pc-002',
@@ -314,7 +314,7 @@ export const products = [
     forRent: false,
     featured: false,
     image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'pc-003',
@@ -331,7 +331,7 @@ export const products = [
     forRent: false,
     featured: false,
     image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'pc-004',
@@ -348,7 +348,7 @@ export const products = [
     forRent: false,
     featured: false,
     image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'pc-005',
@@ -365,7 +365,7 @@ export const products = [
     forRent: true,
     featured: true,
     image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&q=80',
-    locations: ['Vijayawada'],
+    locations: ['Vijayawada', 'Khammam'],
   },
 
   // --- Hospital Furniture ---
@@ -384,7 +384,7 @@ export const products = [
     forRent: true,
     featured: false,
     image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'hf-002',
@@ -401,7 +401,7 @@ export const products = [
     forRent: true,
     featured: false,
     image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'hf-003',
@@ -418,7 +418,7 @@ export const products = [
     forRent: false,
     featured: false,
     image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur'],
+    locations: ['Vijayawada', 'Guntur', 'Khammam'],
   },
 
   // --- Home Healthcare ---
@@ -437,7 +437,7 @@ export const products = [
     forRent: false,
     featured: false,
     image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'hh-002',
@@ -454,7 +454,7 @@ export const products = [
     forRent: false,
     featured: false,
     image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
     id: 'hh-003',
@@ -471,7 +471,7 @@ export const products = [
     forRent: true,
     featured: false,
     image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&q=80',
-    locations: ['Vijayawada', 'Guntur', 'Rajahmundry'],
+    locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
 ];
 

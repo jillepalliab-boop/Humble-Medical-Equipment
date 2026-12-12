@@ -5,12 +5,12 @@ import './FAQs.css';
 
 const faqs = [
   { q: 'Does Humble Medical Equipment sell and rent medical equipment?', a: 'Yes. Customers can enquire about purchasing or renting available medical equipment. We offer flexible options for both individual and institutional requirements.' },
-  { q: 'Which locations do you serve?', a: 'Our primary service locations are Vijayawada, Rajahmundry and Guntur in Andhra Pradesh. Contact us for enquiries from other areas.' },
+  { q: 'Which locations do you serve?', a: 'Our primary service locations are Vijayawada, Rajahmundry, Guntur and Khammam in Andhra Pradesh. Contact us for enquiries from other areas.' },
   { q: 'Can I rent a hospital bed for home use?', a: 'Yes. You can enquire about manual, semi-Fowler and electric hospital beds for home-care requirements, subject to availability. Daily, weekly and monthly rental options are available.' },
   { q: 'Can I rent an oxygen concentrator?', a: 'You can enquire about oxygen concentrator rental options. We have 5 LPM and 10 LPM concentrators available, subject to stock. Contact our team to confirm current availability.' },
   { q: 'What rental durations are available?', a: 'Daily, weekly and monthly rental arrangements can be offered depending on equipment availability and rental terms. Contact our team for specific equipment rental periods.' },
   { q: 'How can I place an order?', a: 'Browse the products on our website, select Buy or Rent, and add items to your cart. Submit your order enquiry with delivery details and our team will contact you to confirm the order and arrange delivery.' },
-  { q: 'Do you provide delivery?', a: 'Contact our team to confirm delivery availability and charges for your location. We serve Vijayawada, Rajahmundry and Guntur primarily.' },
+  { q: 'Do you provide delivery?', a: 'Contact our team to confirm delivery availability and charges for your location. We serve Vijayawada, Rajahmundry, Guntur and Khammam primarily.' },
   { q: 'Is a security deposit required for rentals?', a: 'A security deposit is typically applicable for rental equipment and will be communicated clearly before booking confirmation. It is refundable on return of the equipment in good condition.' },
   { q: 'What are your working hours?', a: 'We are available Monday to Saturday, 9:00 AM to 7:00 PM. For urgent requirements, you can also reach us via WhatsApp.' },
   { q: 'Can healthcare facilities place bulk orders?', a: 'Yes. We cater to hospitals, clinics, nursing homes and other healthcare institutions with bulk supply, institutional quotations and equipment rental arrangements. Contact us for a formal quote.' },

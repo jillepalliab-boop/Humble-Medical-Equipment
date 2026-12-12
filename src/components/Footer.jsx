@@ -15,7 +15,7 @@ export default function Footer() {
             </p>
             <p className="footer-desc">
               Serving patients, families and healthcare facilities across
-              Vijayawada, Rajahmundry and Guntur with reliable medical equipment
+              Vijayawada, Rajahmundry, Guntur and Khammam with reliable medical equipment
               for purchase and rent.
             </p>
             <a
@@ -63,27 +63,20 @@ export default function Footer() {
           <div className="footer-col">
             <h4 className="footer-heading">Our Locations</h4>
             <ul className="footer-locations">
-              <li>
-                <MapPin size={15} className="footer-icon" />
-                <div>
-                  <strong>Vijayawada</strong>
-                  <Link to="/locations/vijayawada">View Details →</Link>
-                </div>
-              </li>
-              <li>
-                <MapPin size={15} className="footer-icon" />
-                <div>
-                  <strong>Rajahmundry</strong>
-                  <Link to="/locations/rajahmundry">View Details →</Link>
-                </div>
-              </li>
-              <li>
-                <MapPin size={15} className="footer-icon" />
-                <div>
-                  <strong>Guntur</strong>
-                  <Link to="/locations/guntur">View Details →</Link>
-                </div>
-              </li>
+              {[
+                { city: 'Vijayawada', path: '/locations/vijayawada' },
+                { city: 'Rajahmundry', path: '/locations/rajahmundry' },
+                { city: 'Guntur', path: '/locations/guntur' },
+                { city: 'Khammam', path: '/locations/khammam' },
+              ].map(loc => (
+                <li key={loc.city}>
+                  <MapPin size={15} className="footer-icon" />
+                  <div>
+                    <strong>{loc.city}</strong>
+                    <Link to={loc.path}>View Details →</Link>
+                  </div>
+                </li>
+              ))}
             </ul>
 
             <h4 className="footer-heading" style={{ marginTop: '20px' }}>Contact</h4>
@@ -118,7 +111,7 @@ export default function Footer() {
           <div className="footer-bottom-links">
             <Link to="/faqs">FAQs</Link>
             <Link to="/contact-us">Contact</Link>
-            <span>Vijayawada · Rajahmundry · Guntur · Andhra Pradesh</span>
+            <span>Vijayawada · Rajahmundry · Guntur · Khammam · Andhra Pradesh</span>
           </div>
         </div>
       </div>
