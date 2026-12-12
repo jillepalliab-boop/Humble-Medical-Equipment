@@ -69,6 +69,10 @@
   height: 64px;
 }
 
+/* Hide mobile contact buttons on desktop */
+.navbar-wa-btn,
+.navbar-phone-btn { display: none; }
+
 .navbar-logo img {
   height: 42px;
   width: auto;
@@ -192,37 +196,42 @@
 .mobile-menu-btn:hover { background: var(--light-bg); }
 
 /* ── Mobile sticky WA + Phone in navbar ── */
+/* Hidden on desktop, shown on mobile */
 .navbar-wa-btn {
-  display: none; /* shown only on mobile via media query */
+  display: none;
   align-items: center;
   gap: 5px;
-  background: #DCFCE7;
-  color: #16A34A;
-  font-size: 0.75rem;
+  background: #16A34A;
+  color: #fff;
+  font-size: 0.72rem;
   font-weight: 700;
-  padding: 7px 10px;
-  border-radius: 7px;
+  padding: 8px 11px;
+  border-radius: 8px;
   white-space: nowrap;
   transition: background 0.15s;
   text-decoration: none;
+  flex-shrink: 0;
 }
-.navbar-wa-btn:hover { background: #BBF7D0; }
+.navbar-wa-btn:hover { background: #15803D; }
 
 .navbar-phone-btn {
-  display: none; /* shown only on mobile via media query */
+  display: none;
   align-items: center;
   gap: 5px;
-  background: var(--light-bg);
-  color: var(--primary);
-  font-size: 0.75rem;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.72rem;
   font-weight: 700;
-  padding: 7px 10px;
-  border-radius: 7px;
+  padding: 8px 11px;
+  border-radius: 8px;
   white-space: nowrap;
   transition: background 0.15s;
   text-decoration: none;
+  flex-shrink: 0;
 }
-.navbar-phone-btn:hover { background: #D1E9FF; }
+.navbar-phone-btn:hover { background: var(--primary-dark); }
+
+.navbar-contact-text { font-size: 0.72rem; font-weight: 700; }
 
 /* ── Mobile overlay ── */
 .mobile-overlay {
@@ -364,23 +373,52 @@
   .mobile-menu-btn { display: flex; }
   .mobile-overlay { display: block; }
   .mobile-menu { display: flex; }
-  /* Hide topbar on tablet/mobile — contact info shown in navbar */
   .topbar { display: none; }
-  /* Show mobile WA + phone in navbar */
+
+  /* Mobile navbar: WA | LOGO (center) | Phone | Cart | ☰ */
+  .navbar-inner {
+    display: grid;
+    grid-template-columns: auto 1fr auto auto auto;
+    align-items: center;
+    gap: 6px;
+    height: 60px;
+    padding: 0 12px;
+  }
+
+  /* Show WA and phone buttons */
   .navbar-wa-btn { display: flex; }
   .navbar-phone-btn { display: flex; }
+
+  /* Logo centered in its grid cell */
+  .navbar-logo {
+    display: flex;
+    justify-content: center;
+  }
+  .navbar-logo img {
+    height: 38px;
+  }
+
+  /* Cart + hamburger side by side */
+  .navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: 0;
+  }
 }
 
 @media (max-width: 480px) {
-  .navbar-inner { height: 56px; }
+  .navbar-inner { height: 56px; gap: 4px; padding: 0 10px; }
   .navbar-logo img { height: 34px; }
-  /* Show text labels on medium mobile */
-  .navbar-wa-text { display: inline; }
-  .navbar-phone-text { display: inline; }
+  .navbar-wa-btn { padding: 7px 8px; }
+  .navbar-phone-btn { padding: 7px 8px; }
+  .navbar-contact-text { font-size: 0.68rem; }
 }
 
-@media (max-width: 360px) {
-  /* Very small screens: icon only */
-  .navbar-wa-text { display: none; }
-  .navbar-phone-text { display: none; }
+@media (max-width: 380px) {
+  /* Very small: hide text, icons only */
+  .navbar-contact-text { display: none; }
+  .navbar-wa-btn { padding: 8px; border-radius: 50%; }
+  .navbar-phone-btn { padding: 8px; border-radius: 50%; }
+  .navbar-logo img { height: 30px; }
 }

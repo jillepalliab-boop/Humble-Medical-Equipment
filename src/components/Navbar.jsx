@@ -88,11 +88,27 @@ export default function Navbar() {
       {/* ── Main nav ── */}
       <nav className={`navbar${scrolled ? ' navbar-scrolled' : ''}`}>
         <div className="container navbar-inner">
+
+          {/* ── MOBILE LAYOUT: WA | LOGO (center) | Phone | Cart | Menu ── */}
+          {/* WhatsApp - left on mobile */}
+          <a href="https://wa.me/919666566881" target="_blank" rel="noopener noreferrer"
+            className="navbar-wa-btn" aria-label="WhatsApp">
+            <MessageCircle size={17} />
+            <span className="navbar-contact-text">WhatsApp</span>
+          </a>
+
+          {/* Logo - always centered on mobile */}
           <Link to="/" className="navbar-logo">
             <img src="/logo.jpeg" alt="Humble Medical Equipment" />
           </Link>
 
-          {/* Desktop links */}
+          {/* Phone - right on mobile */}
+          <a href="tel:+919666566881" className="navbar-phone-btn" aria-label="Call us">
+            <Phone size={15} />
+            <span className="navbar-contact-text">96665 66881</span>
+          </a>
+
+          {/* Desktop links (hidden on mobile) */}
           <ul className="navbar-links">
             {navLinks.map((link) =>
               link.children ? (
@@ -130,17 +146,8 @@ export default function Navbar() {
             )}
           </ul>
 
-          {/* Right actions */}
+          {/* Cart + Rent + Hamburger */}
           <div className="navbar-actions">
-            {/* Mobile: WhatsApp + Phone sticky in navbar */}
-            <a href="https://wa.me/919666566881" target="_blank" rel="noopener noreferrer" className="navbar-wa-btn" aria-label="WhatsApp">
-              <MessageCircle size={18} />
-              <span className="navbar-wa-text">WhatsApp</span>
-            </a>
-            <a href="tel:+919666566881" className="navbar-phone-btn" aria-label="Call">
-              <Phone size={16} />
-              <span className="navbar-phone-text">96665 66881</span>
-            </a>
             <Link to="/cart" className="cart-btn" aria-label="Cart">
               <ShoppingCart size={20} />
               {totalItems > 0 && <span className="cart-badge">{totalItems}</span>}
@@ -156,6 +163,7 @@ export default function Navbar() {
               {menuOpen ? <X size={22} /> : <Menu size={22} />}
             </button>
           </div>
+
         </div>
       </nav>
 
