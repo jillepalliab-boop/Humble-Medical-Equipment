@@ -231,7 +231,11 @@
 }
 .navbar-phone-btn:hover { background: var(--primary-dark); }
 
-.navbar-contact-text { font-size: 0.72rem; font-weight: 700; }
+.navbar-contact-text {
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
 
 /* ── Mobile overlay ── */
 .mobile-overlay {
@@ -284,7 +288,7 @@
 .mobile-contact-strip {
   display: flex;
   gap: 8px;
-  padding: 12px 20px;
+  padding: 10px 16px;
   background: var(--light-bg);
   border-bottom: 1px solid var(--grey-200);
 }
@@ -293,15 +297,17 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
-  padding: 9px 10px;
+  gap: 5px;
+  padding: 9px 8px;
   border-radius: 8px;
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   font-weight: 700;
   background: var(--white);
   color: var(--primary);
   border: 1.5px solid var(--primary);
   transition: all 0.18s;
+  white-space: nowrap;
+  overflow: hidden;
 }
 .mobile-contact-btn.whatsapp { color: #16A34A; border-color: #16A34A; }
 .mobile-contact-btn:hover { opacity: 0.8; }
