@@ -89,7 +89,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -106,7 +106,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -123,7 +123,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Khammam'],
   },
   {
@@ -140,7 +140,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
     locations: ['Vijayawada', 'Khammam'],
   },
   {
@@ -157,7 +157,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
 
@@ -246,7 +246,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -263,7 +263,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -280,7 +280,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80',
     locations: ['Vijayawada', 'Khammam'],
   },
   {
@@ -297,7 +297,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
 
@@ -316,7 +316,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -333,7 +333,7 @@ export const products = [
     forSale: true,
     forRent: false,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -350,7 +350,7 @@ export const products = [
     forSale: true,
     forRent: false,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -367,7 +367,7 @@ export const products = [
     forSale: true,
     forRent: false,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -384,7 +384,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=500&q=80',
     locations: ['Vijayawada', 'Khammam'],
   },
 
@@ -403,7 +403,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -420,7 +420,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -437,7 +437,7 @@ export const products = [
     forSale: true,
     forRent: false,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=500&q=80',
     locations: ['Vijayawada', 'Guntur', 'Khammam'],
   },
 
