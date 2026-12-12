@@ -2,6 +2,11 @@
 // Humble Medical Equipment – Product catalogue
 // ============================================================
 
+// Local asset images
+import imgOxygenCylinder from '../assets/oxygen cylinder.webp';
+import imgWheelchair from '../assets/Wheelchairs & Mobility.webp';
+import imgHomeHealthcare from '../assets/home healthcare.jpg';
+
 export const categories = [
   {
     id: 'hospital-beds',
@@ -9,7 +14,6 @@ export const categories = [
     icon: '🛏️',
     description: 'Electric, manual, ICU and semi-Fowler beds for home and hospital.',
     slug: 'hospital-beds',
-    // Hospital bed with patient — clearly a medical bed
     image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&q=80',
   },
   {
@@ -18,8 +22,7 @@ export const categories = [
     icon: '🫁',
     description: 'Oxygen concentrators, cylinders, flow meters and regulators.',
     slug: 'oxygen-equipment',
-    // Medical oxygen mask / respiratory equipment
-    image: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&q=80',
+    image: imgOxygenCylinder,
   },
   {
     id: 'wheelchairs',
@@ -27,8 +30,7 @@ export const categories = [
     icon: '♿',
     description: 'Manual, electric and commode wheelchairs plus walkers and sticks.',
     slug: 'wheelchairs',
-    // Wheelchair clearly visible
-    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80',
+    image: imgWheelchair,
   },
   {
     id: 'patient-care',
@@ -36,7 +38,6 @@ export const categories = [
     icon: '🩺',
     description: 'Suction machines, air mattresses, monitors, nebulizers and more.',
     slug: 'patient-care',
-    // Patient monitoring equipment / hospital monitors
     image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600&q=80',
   },
   {
@@ -45,7 +46,6 @@ export const categories = [
     icon: '🪑',
     description: 'Bedside lockers, overbed tables, IV stands and examination tables.',
     slug: 'hospital-furniture',
-    // Hospital ward with beds, furniture clearly visible
     image: 'https://images.unsplash.com/photo-1519494080410-f9aa76cb4283?w=600&q=80',
   },
   {
@@ -54,8 +54,7 @@ export const categories = [
     icon: '🏠',
     description: 'Thermometers, glucometers, nebulizers and personal care products.',
     slug: 'home-healthcare',
-    // Home care / nurse visiting elderly at home
-    image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80',
+    image: imgHomeHealthcare,
   },
 ];
 
@@ -162,7 +161,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=500&q=80',
+    image: imgOxygenCylinder,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -179,7 +178,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=500&q=80',
+    image: imgOxygenCylinder,
     locations: ['Vijayawada', 'Guntur', 'Khammam'],
   },
   {
@@ -196,7 +195,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=500&q=80',
+    image: imgOxygenCylinder,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -213,7 +212,7 @@ export const products = [
     forSale: true,
     forRent: false,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=500&q=80',
+    image: imgOxygenCylinder,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
 
@@ -232,7 +231,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80',
+    image: imgWheelchair,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -249,7 +248,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80',
+    image: imgWheelchair,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -266,7 +265,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80',
+    image: imgWheelchair,
     locations: ['Vijayawada', 'Khammam'],
   },
   {
@@ -283,7 +282,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80',
+    image: imgWheelchair,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
 
@@ -442,7 +441,7 @@ export const products = [
     forSale: true,
     forRent: false,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&q=80',
+    image: imgHomeHealthcare,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -459,7 +458,7 @@ export const products = [
     forSale: true,
     forRent: false,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&q=80',
+    image: imgHomeHealthcare,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -476,7 +475,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: false,
-    image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&q=80',
+    image: imgHomeHealthcare,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
 ];
