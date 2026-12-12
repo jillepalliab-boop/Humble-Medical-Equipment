@@ -191,6 +191,39 @@
 }
 .mobile-menu-btn:hover { background: var(--light-bg); }
 
+/* ── Mobile sticky WA + Phone in navbar ── */
+.navbar-wa-btn {
+  display: none; /* shown only on mobile via media query */
+  align-items: center;
+  gap: 5px;
+  background: #DCFCE7;
+  color: #16A34A;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 7px 10px;
+  border-radius: 7px;
+  white-space: nowrap;
+  transition: background 0.15s;
+  text-decoration: none;
+}
+.navbar-wa-btn:hover { background: #BBF7D0; }
+
+.navbar-phone-btn {
+  display: none; /* shown only on mobile via media query */
+  align-items: center;
+  gap: 5px;
+  background: var(--light-bg);
+  color: var(--primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 7px 10px;
+  border-radius: 7px;
+  white-space: nowrap;
+  transition: background 0.15s;
+  text-decoration: none;
+}
+.navbar-phone-btn:hover { background: #D1E9FF; }
+
 /* ── Mobile overlay ── */
 .mobile-overlay {
   display: none;
@@ -331,11 +364,23 @@
   .mobile-menu-btn { display: flex; }
   .mobile-overlay { display: block; }
   .mobile-menu { display: flex; }
-  /* Hide topbar on tablet/mobile — phone number is in mobile menu */
+  /* Hide topbar on tablet/mobile — contact info shown in navbar */
   .topbar { display: none; }
+  /* Show mobile WA + phone in navbar */
+  .navbar-wa-btn { display: flex; }
+  .navbar-phone-btn { display: flex; }
 }
 
 @media (max-width: 480px) {
   .navbar-inner { height: 56px; }
-  .navbar-logo img { height: 36px; }
+  .navbar-logo img { height: 34px; }
+  /* Show text labels on medium mobile */
+  .navbar-wa-text { display: inline; }
+  .navbar-phone-text { display: inline; }
+}
+
+@media (max-width: 360px) {
+  /* Very small screens: icon only */
+  .navbar-wa-text { display: none; }
+  .navbar-phone-text { display: none; }
 }

@@ -132,6 +132,15 @@ export default function Navbar() {
 
           {/* Right actions */}
           <div className="navbar-actions">
+            {/* Mobile: WhatsApp + Phone sticky in navbar */}
+            <a href="https://wa.me/919666566881" target="_blank" rel="noopener noreferrer" className="navbar-wa-btn" aria-label="WhatsApp">
+              <MessageCircle size={18} />
+              <span className="navbar-wa-text">WhatsApp</span>
+            </a>
+            <a href="tel:+919666566881" className="navbar-phone-btn" aria-label="Call">
+              <Phone size={16} />
+              <span className="navbar-phone-text">96665 66881</span>
+            </a>
             <Link to="/cart" className="cart-btn" aria-label="Cart">
               <ShoppingCart size={20} />
               {totalItems > 0 && <span className="cart-badge">{totalItems}</span>}
