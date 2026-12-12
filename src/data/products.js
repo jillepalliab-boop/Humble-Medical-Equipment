@@ -3,20 +3,21 @@
 // ============================================================
 
 // ── Category images (local assets) ──
-import imgOxygenCylinder   from '../assets/oxygen cylinder.webp';
-import imgWheelchair       from '../assets/Wheelchairs & Mobility.webp';
-import imgHomeHealthcare   from '../assets/home healthcare.jpg';
+import imgOxygenCylinder     from '../assets/oxygen cylinder.webp';
+import imgWheelchair         from '../assets/Wheelchairs & Mobility.webp';
+import imgHomeHealthcare     from '../assets/home healthcare.jpg';
 
-// ── Product images (local assets) ──
-import imgBedElectric3F    from '../assets/bed-electric-3function.jpg';
-import imgBedManual2F      from '../assets/bed-manual-2function.jpg';
-import imgBedSemiFowler    from '../assets/bed-semi-fowler.jpg';
-import imgBedICU5F         from '../assets/bed-icu-5function.jpg';
-import imgAirMattress      from '../assets/air-mattress.jpg';
-import imgOxyCon5LPM       from '../assets/oxygen-concentrator-5lpm.jpg';
-import imgOxyCon10LPM      from '../assets/oxygen-concentrator-10lpm.jpg';
-import imgPatientMonitor   from '../assets/patient-monitor.jpg';
-import imgSuctionMachine   from '../assets/suction-machine.jpg';
+// ── Product images (local assets — exact product shots) ──
+import imgBedElectric3F      from '../assets/Electric Hospital Bed (3 Function).webp';
+import imgBedManual2F        from '../assets/Manual Hospital Bed (2 Function).avif';
+import imgBedSemiFowler      from '../assets/Semi-Fowler Bed.webp';
+import imgBedICU5F           from '../assets/Five-Function ICU Bed.jpg';
+import imgBedManualWard      from '../assets/bed-manual-2function.jpg';
+import imgPatientMonitor5P   from '../assets/Patient Monitor (5-Parameter).webp';
+import imgOxyCon5LPM         from '../assets/oxygen-concentrator-5lpm.jpg';
+import imgOxyCon10LPM        from '../assets/oxygen-concentrator-10lpm.jpg';
+import imgSuctionMachine     from '../assets/suction-machine.jpg';
+import imgAirMattress        from '../assets/air-mattress.jpg';
 
 export const categories = [
   {
@@ -363,7 +364,7 @@ export const products = [
     forSale: true,
     forRent: false,
     featured: false,
-    image: imgPatientMonitor,
+    image: imgPatientMonitor5P,
     locations: ['Vijayawada', 'Guntur', 'Rajahmundry', 'Khammam'],
   },
   {
@@ -380,7 +381,7 @@ export const products = [
     forSale: true,
     forRent: true,
     featured: true,
-    image: imgPatientMonitor,
+    image: imgPatientMonitor5P,
     locations: ['Vijayawada', 'Khammam'],
   },
 
