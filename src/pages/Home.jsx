@@ -1,14 +1,73 @@
 import { Link } from 'react-router-dom';
+import { useState, useEffect, useCallback } from 'react';
 import {
   ShoppingCart, CalendarDays, Truck, Headphones,
   Star, ChevronRight, CheckCircle2, Building2,
-  Home as HomeIcon, MapPin, MessageCircle, Phone, ArrowRight
+  Home as HomeIcon, MapPin, MessageCircle, Phone, ArrowRight,
+  ChevronLeft, ChevronRight as ChevronRightIcon
 } from 'lucide-react';
 import ProductCard from '../components/ProductCard';
 import { getFeaturedProducts, categories } from '../data/products';
 import './Home.css';
 
 const featured = getFeaturedProducts();
+
+// ── 4 Hero Slides ──
+const heroSlides = [
+  {
+    id: 1,
+    label: 'Hospital Beds',
+    title: 'Quality Hospital Beds',
+    titleAccent: 'For Home & Hospital',
+    subtitle: 'Electric, manual, semi-Fowler and ICU beds available for purchase and rental. Delivered across Vijayawada, Rajahmundry, Guntur & Khammam.',
+    ctaPrimary: { label: 'Buy Hospital Beds', href: '/categories/hospital-beds' },
+    ctaSecondary: { label: 'Rent a Bed', href: '/medical-equipment-on-rent' },
+    bg: 'linear-gradient(135deg, #0D1B3E 0%, #1A56C4 60%, #1AAB8A 100%)',
+    image: null, // uses CSS gradient
+    stat1: { value: '6+', label: 'Bed Types' },
+    stat2: { value: '4', label: 'Locations' },
+    stat3: { value: '24/7', label: 'Support' },
+  },
+  {
+    id: 2,
+    label: 'Oxygen Equipment',
+    title: 'Oxygen Concentrators',
+    titleAccent: '& Cylinders on Rent',
+    subtitle: '5 LPM and 10 LPM oxygen concentrators, cylinders with regulators and accessories — available for home use and hospitals.',
+    ctaPrimary: { label: 'View Oxygen Equipment', href: '/categories/oxygen-equipment' },
+    ctaSecondary: { label: 'Rent Now', href: '/medical-equipment-on-rent' },
+    bg: 'linear-gradient(135deg, #064E3B 0%, #047857 50%, #1A56C4 100%)',
+    stat1: { value: '5', label: 'LPM & 10 LPM' },
+    stat2: { value: '₹180', label: 'Rent/Day' },
+    stat3: { value: 'Home', label: 'Delivery' },
+  },
+  {
+    id: 3,
+    label: 'Wheelchairs & Mobility',
+    title: 'Wheelchairs &',
+    titleAccent: 'Mobility Aids',
+    subtitle: 'Manual, electric and commode wheelchairs, walker frames and mobility aids for patients recovering at home or in hospitals.',
+    ctaPrimary: { label: 'View Wheelchairs', href: '/categories/wheelchairs' },
+    ctaSecondary: { label: 'Rent a Wheelchair', href: '/medical-equipment-on-rent' },
+    bg: 'linear-gradient(135deg, #1E1B4B 0%, #4338CA 55%, #0EA5E9 100%)',
+    stat1: { value: '4+', label: 'Wheelchair Types' },
+    stat2: { value: '₹60', label: 'Rent/Day' },
+    stat3: { value: 'All', label: '4 Cities' },
+  },
+  {
+    id: 4,
+    label: 'Home Healthcare',
+    title: 'Complete Medical',
+    titleAccent: 'Equipment Solutions',
+    subtitle: 'From thermometers and BP monitors to patient monitors and suction machines — buy or rent the right equipment for home patient care.',
+    ctaPrimary: { label: 'Browse All Equipment', href: '/medical-equipment-for-sale' },
+    ctaSecondary: { label: 'Contact Our Team', href: '/contact-us' },
+    bg: 'linear-gradient(135deg, #0D1B3E 0%, #1A56C4 50%, #7C3AED 100%)',
+    stat1: { value: '500+', label: 'Products' },
+    stat2: { value: 'Buy', label: '& Rent' },
+    stat3: { value: '4', label: 'Locations' },
+  },
+];
 
 const whyUs = [
   { icon: <Star size={22} />,        title: 'Quality Equipment',        desc: 'Carefully sourced from trusted manufacturers for safety and durability.' },
@@ -60,62 +119,73 @@ const homeCarItems = [
 ];
 
 export default function Home() {
+  const [current, setCurrent] = useState(0);
+  const [isAnimating, setIsAnimating] = useState(false);
+
+  const goTo = useCallback((index) => {
+    if (isAnimating) return;
+    setIsAnimating(true);
+    setCurrent(index);
+    setTimeout(() => setIsAnimating(false), 600);
+  }, [isAnimating]);
+
+  const next = useCallback(() => goTo((current + 1) % heroSlides.length), [current, goTo]);
+  const prev = useCallback(() => goTo((current - 1 + heroSlides.length) % heroSlides.length), [current, goTo]);
+
+  // Auto-play every 5 seconds
+  useEffect(() => {
+    const timer = setInterval(next, 5000);
+    return () => clearInterval(timer);
+  }, [next]);
+
+  const slide = heroSlides[current];
+
   return (
     <div className="page-enter">
 
-      {/* ════════════════ HERO ════════════════ */}
-      <section className="hero">
-        <div className="hero-bg-overlay" />
-        <div className="container hero-content">
+      {/* ════════════════ HERO SLIDER ════════════════ */}
+      <section className="hero-slider" style={{ background: slide.bg }}>
+        <div className="hero-slider-bg-overlay" />
+
+        {/* Slide content */}
+        <div className={`container hero-slide-content${isAnimating ? ' animating' : ''}`} key={slide.id}>
           <div className="hero-text">
             <div className="hero-label">
               <span className="hero-label-dot" />
-              Andhra Pradesh's Trusted Medical Equipment Partner
+              {slide.label}
             </div>
             <h1 className="hero-title">
-              Complete Medical Equipment
-              <span className="hero-title-accent"> Solutions</span>
+              {slide.title}
+              <span className="hero-title-accent"> {slide.titleAccent}</span>
             </h1>
-            <p className="hero-subtitle">
-              Buy or rent hospital beds, oxygen concentrators, wheelchairs and
-              home healthcare equipment. Serving Vijayawada, Rajahmundry,
-              Guntur &amp; Khammam.
-            </p>
+            <p className="hero-subtitle">{slide.subtitle}</p>
             <div className="hero-ctas">
-              <Link to="/medical-equipment-for-sale" className="btn btn-primary btn-lg">
-                <ShoppingCart size={18} /> Buy Equipment
+              <Link to={slide.ctaPrimary.href} className="btn btn-primary btn-lg">
+                <ShoppingCart size={18} /> {slide.ctaPrimary.label}
               </Link>
-              <Link to="/medical-equipment-on-rent" className="btn btn-teal btn-lg">
-                <CalendarDays size={18} /> Rent Equipment
-              </Link>
-              <Link to="/contact-us" className="btn btn-outline-white btn-lg">
-                Contact Our Team
+              <Link to={slide.ctaSecondary.href} className="btn btn-teal btn-lg">
+                <CalendarDays size={18} /> {slide.ctaSecondary.label}
               </Link>
             </div>
             <div className="hero-stats">
               <div className="hero-stat">
-                <strong>500+</strong>
-                <span>Products</span>
+                <strong>{slide.stat1.value}</strong>
+                <span>{slide.stat1.label}</span>
               </div>
               <div className="hero-stat-divider" />
               <div className="hero-stat">
-                <strong>4</strong>
-                <span>Locations</span>
+                <strong>{slide.stat2.value}</strong>
+                <span>{slide.stat2.label}</span>
               </div>
               <div className="hero-stat-divider" />
               <div className="hero-stat">
-                <strong>24/7</strong>
-                <span>WhatsApp</span>
-              </div>
-              <div className="hero-stat-divider" />
-              <div className="hero-stat">
-                <strong>Buy</strong>
-                <span>&amp; Rent</span>
+                <strong>{slide.stat3.value}</strong>
+                <span>{slide.stat3.label}</span>
               </div>
             </div>
           </div>
 
-          {/* Hero right card — mobile hides */}
+          {/* Quick Enquiry card */}
           <div className="hero-card-wrap">
             <div className="hero-card">
               <div className="hero-card-title">Quick Enquiry</div>
@@ -138,6 +208,38 @@ export default function Home() {
               </div>
             </div>
           </div>
+        </div>
+
+        {/* ── Slider controls ── */}
+        <button className="slider-arrow slider-arrow-prev" onClick={prev} aria-label="Previous slide">
+          <ChevronLeft size={22} />
+        </button>
+        <button className="slider-arrow slider-arrow-next" onClick={next} aria-label="Next slide">
+          <ChevronRightIcon size={22} />
+        </button>
+
+        {/* ── Dot indicators ── */}
+        <div className="slider-dots">
+          {heroSlides.map((s, i) => (
+            <button
+              key={s.id}
+              className={`slider-dot${i === current ? ' active' : ''}`}
+              onClick={() => goTo(i)}
+              aria-label={`Go to slide ${i + 1}`}
+            />
+          ))}
+        </div>
+
+        {/* ── Slide counter ── */}
+        <div className="slider-counter">
+          <span className="slider-counter-current">{String(current + 1).padStart(2, '0')}</span>
+          <span className="slider-counter-sep"> / </span>
+          <span className="slider-counter-total">{String(heroSlides.length).padStart(2, '0')}</span>
+        </div>
+
+        {/* ── Progress bar ── */}
+        <div className="slider-progress">
+          <div className="slider-progress-fill" key={`${current}-progress`} />
         </div>
       </section>
 
