@@ -1,4 +1,7 @@
-import { Link } from 'react-router-dom';
+import imgCityVijayawada   from '../assets/city-vijayawada.jpg';
+import imgCityRajahmundry  from '../assets/city-rajahmundry.jpg';
+import imgCityGuntur       from '../assets/city-guntur.jpg';
+import imgCityKhammam      from '../assets/city-khammam.jpg';
 import { useState, useEffect, useCallback } from 'react';
 import {
   ShoppingCart, CalendarDays, Truck, Headphones,
@@ -84,32 +87,28 @@ const locations = [
     tag: 'Primary Location',
     desc: 'Full equipment range covering the Krishna district.',
     path: '/locations/vijayawada',
-    img: 'https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600&q=80',
-    color: '#1A56C4',
+    img: imgCityVijayawada,
   },
   {
     name: 'Rajahmundry',
     tag: 'Service Location',
     desc: 'Sales and rentals across the East Godavari district.',
     path: '/locations/rajahmundry',
-    img: 'https://images.unsplash.com/photo-1567473030492-533b30c5494e?w=600&q=80',
-    color: '#1AAB8A',
+    img: imgCityRajahmundry,
   },
   {
     name: 'Guntur',
     tag: 'Service Location',
     desc: 'Affordable solutions for patients and hospitals in Guntur.',
     path: '/locations/guntur',
-    img: 'https://images.unsplash.com/photo-1590080875852-4a506ac48ed7?w=600&q=80',
-    color: '#7C3AED',
+    img: imgCityGuntur,
   },
   {
     name: 'Khammam',
     tag: 'Service Location',
     desc: 'Medical equipment sales and rentals serving Khammam district.',
     path: '/locations/khammam',
-    img: 'https://images.unsplash.com/photo-1619468129361-605ebea04b44?w=600&q=80',
-    color: '#DC2626',
+    img: imgCityKhammam,
   },
 ];
 
