@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
-import imgCityVijayawada   from '../assets/city-vijayawada.jpg';
-import imgCityRajahmundry  from '../assets/city-rajahmundry.jpg';
+import imgCityVijayawada   from '../assets/Vijayawada.jpeg';
+import imgCityRajahmundry  from '../assets/Rajhmundry.jpeg';
 import imgCityGuntur       from '../assets/city-guntur.jpg';
-import imgCityKhammam      from '../assets/city-khammam.jpg';
+import imgCityKhammam      from '../assets/Khammam.jpeg';
 import { useState, useEffect, useCallback } from 'react';
 import {
   ShoppingCart, CalendarDays, Truck, Headphones,
