@@ -74,7 +74,7 @@ export default function Checkout() {
 
             <div className="form-group">
               <label className="form-label">Email Address</label>
-              <input name="email" type="email" className="form-input" value={form.email} onChange={handleChange} placeholder="your@email.com" />
+              <input name="email" type="email" className="form-input" value={form.email} onChange={handleChange} placeholder="info@humblemedicalequipment.com" />
             </div>
 
             <div className="form-group">

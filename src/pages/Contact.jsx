@@ -45,11 +45,11 @@ export default function Contact() {
                   <div className="ci-note">Quickest response</div>
                 </div>
               </a>
-              <a href="mailto:info@humblemedical.in" className="contact-info-card">
+              <a href="mailto:info@humblemedicalequipment.com" className="contact-info-card">
                 <div className="ci-icon"><Mail size={20} /></div>
                 <div>
                   <div className="ci-label">Email</div>
-                  <div className="ci-value">info@humblemedical.in</div>
+                  <div className="ci-value">info@humblemedicalequipment.com</div>
                 </div>
               </a>
               <div className="contact-info-card">
@@ -109,7 +109,7 @@ export default function Contact() {
 
                 <div className="form-group">
                   <label className="form-label">Email Address</label>
-                  <input name="email" type="email" className="form-input" value={form.email} onChange={e => setForm({...form, email: e.target.value})} placeholder="your@email.com" />
+                  <input name="email" type="email" className="form-input" value={form.email} onChange={e => setForm({...form, email: e.target.value})} placeholder="info@humblemedicalequipment.com" />
                 </div>
 
                 <div className="grid grid-2">

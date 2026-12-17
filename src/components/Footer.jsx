@@ -93,7 +93,7 @@ export default function Footer() {
               </li>
               <li>
                 <Mail size={14} />
-                <a href="mailto:info@humblemedical.in">info@humblemedical.in</a>
+                <a href="mailto:info@humblemedicalequipment.com">info@humblemedicalequipment.com</a>
               </li>
               <li>
                 <Clock size={14} />
